@@ -1,0 +1,14 @@
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\bin\Debug\net8.0\Bmatec001.exe
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\bin\Debug\net8.0\Bmatec001.deps.json
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\bin\Debug\net8.0\Bmatec001.runtimeconfig.json
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\bin\Debug\net8.0\Bmatec001.dll
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\bin\Debug\net8.0\Bmatec001.pdb
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.AssemblyInfoInputs.cache
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.AssemblyInfo.cs
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.csproj.CoreCompileInputs.cache
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.dll
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\refint\Bmatec001.dll
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.pdb
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\Bmatec001.genruntimeconfig.cache
+C:\Users\luize\Documents\projetos.git\Bmatec001\bmatec001\obj\Debug\net8.0\ref\Bmatec001.dll
